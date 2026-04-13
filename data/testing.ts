@@ -1,0 +1,65 @@
+import type { TestSuite } from "@/types";
+
+export const testSuites: TestSuite[] = [
+  {
+    id: "suite-1",
+    name: "Support Bot - Core Flows",
+    agentId: "agent-1",
+    agentName: "Support Bot",
+    cases: 24,
+    passed: 24,
+    failed: 0,
+    lastRun: "2026-04-13T06:00:00Z",
+    status: "passed",
+  },
+  {
+    id: "suite-2",
+    name: "Sales Assistant - Objection Handling",
+    agentId: "agent-2",
+    agentName: "Sales Assistant",
+    cases: 18,
+    passed: 15,
+    failed: 3,
+    lastRun: "2026-04-12T22:00:00Z",
+    status: "failed",
+  },
+  {
+    id: "suite-3",
+    name: "Onboarding Guide - New User Flow",
+    agentId: "agent-4",
+    agentName: "Onboarding Guide",
+    cases: 12,
+    passed: 12,
+    failed: 0,
+    lastRun: "2026-04-13T06:00:00Z",
+    status: "passed",
+  },
+  {
+    id: "suite-4",
+    name: "Research Agent - Citation Accuracy",
+    agentId: "agent-3",
+    agentName: "Research Agent",
+    cases: 30,
+    passed: 0,
+    failed: 0,
+    lastRun: "2026-04-13T06:00:00Z",
+    status: "running",
+  },
+  {
+    id: "suite-5",
+    name: "Data Analyst Bot - Query Tests",
+    agentId: "agent-5",
+    agentName: "Data Analyst Bot",
+    cases: 20,
+    passed: 0,
+    failed: 0,
+    lastRun: "Never",
+    status: "pending",
+  },
+];
+
+export const recentTestRuns = [
+  { id: "run-1", suite: "Support Bot - Core Flows", result: "passed", duration: "42s", time: "06:00 AM" },
+  { id: "run-2", suite: "Onboarding Guide - New User Flow", result: "passed", duration: "28s", time: "06:00 AM" },
+  { id: "run-3", suite: "Sales Assistant - Objection Handling", result: "failed", duration: "1m 15s", time: "10:00 PM" },
+];
